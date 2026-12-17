@@ -14,6 +14,7 @@ import {
   IconPeople,
   IconPlus,
   IconSearch,
+  IconSend,
   IconSun,
   IconTemplate,
 } from './Icons';
@@ -24,6 +25,7 @@ const links = [
   { href: '/audiences', label: 'Audiences', icon: IconAudience },
   { href: '/campaigns', label: 'Email Campaigns', icon: IconCampaign },
   { href: '/templates', label: 'Email Templates', icon: IconTemplate },
+  { href: '/send-mail', label: 'Send Mail', icon: IconSend },
 ];
 
 function Logo({ collapsed }: { collapsed?: boolean }) {
@@ -167,6 +169,7 @@ export function AppShell({ children }: { children: ReactNode }) {
                 <span className="hide-sm">Create</span>
               </summary>
               <div className="menu-pop">
+                <Link href="/send-mail">Send mail</Link>
                 <Link href="/campaigns/new">New campaign</Link>
                 <Link href="/contacts?new=1">New contact</Link>
                 <Link href="/audiences?new=1">New audience</Link>

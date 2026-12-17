@@ -92,3 +92,11 @@ export function IconMoon() {
     </svg>
   );
 }
+
+export function IconSend() {
+  return (
+    <svg viewBox="0 0 24 24" aria-hidden="true">
+      <path d="M21 3 10 14M21 3l-7 18-4-7-7-4z" />
+    </svg>
+  );
+}
